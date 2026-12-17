@@ -14,22 +14,7 @@ document.addEventListener("keydown", event => {
   if (event.key === "Escape") closeMenu();
 });
 
-const home = location.pathname.endsWith("index.html") || location.pathname.endsWith("/");
-const section = id => home ? "#" + id : "index.html#" + id;
-const pages = [
-  ["About the institute", section("about")],
-  ["Academic departments", section("departments")],
-  ["Admissions guide", section("admissions")],
-  ["Student resources and results", section("resources")],
-  ["Research", section("research")],
-  ["Campus and facilities gallery", section("campus")],
-  ["Noticeboard and news", section("noticeboard")],
-  ["Contact", section("contact")],
-  ["Agriculture", "agriculture.html"],
-  ["Fisheries", "fisheries.html"],
-  ["Food and Nutritional Science", "food.html"],
-  ["Microbiology", "microbiology.html"]
-];
+const pages = [["Home","index.html"],["About","about.html"],["Departments","departments.html"],["Admissions","admissions.html"],["Faculty","faculty.html"],["Campus","campus.html"],["Students","students.html"],["Tuition & scholarships","fees.html"],["Research","research.html"],["Contact & map","contact.html"],["Photo gallery","gallery.html"],["Agriculture","agriculture.html"],["Fisheries","fisheries.html"],["Food and Nutritional Science","food.html"],["Microbiology","microbiology.html"],["Results, syllabus, notices and academic calendar","students.html"],["Hostel and facilities","campus.html"],["Scholarships and fees","fees.html"],["Directions and phone numbers","contact.html"],["Kbd. Md. Sadrul Anam Sardar · Agriculture","faculty.html#agriculture"],["Kbd. Md. Shahin Rana · Agriculture","faculty.html#agriculture"],["Kbd. Md. Zainal Abein · Agriculture","faculty.html#agriculture"],["Kbd. Md. Samial Hasan · Agriculture","faculty.html#agriculture"],["Kbd. Shamima Yesmin · Agriculture","faculty.html#agriculture"],["Kbd. Asmaul Husna · Agriculture","faculty.html#agriculture"],["Kbd. Md. Akteruzzaman · Agriculture","faculty.html#agriculture"],["Dr. Md. Asadujjaman Manik · Fisheries","faculty.html#fisheries"],["Dr. Md. Anisur Rahman Mridha · Fisheries","faculty.html#fisheries"],["Md. Nuruzzaman Khan · Fisheries","faculty.html#fisheries"],["Md. Hasnal Alom · Fisheries","faculty.html#fisheries"],["Mousumi Farjana · Fisheries","faculty.html#fisheries"],["Md. Niamat Hossain · Food and Nutritional Science","faculty.html#food"],["Md. Abdur Razzaque · Food and Nutritional Science","faculty.html#food"],["Md. Khademul Haque · Food and Nutritional Science","faculty.html#food"],["Avijit Kumar Mondal · Food and Nutritional Science","faculty.html#food"],["Md. Tanvir Rahman · Food and Nutritional Science","faculty.html#food"],["Md. Noor Hossain · Food and Nutritional Science","faculty.html#food"],["Dr. Md. Abdur Rahman · Microbiology","faculty.html#microbiology"],["Zannatun Nahar · Microbiology","faculty.html#microbiology"],["Shawkatul Islam · Microbiology","faculty.html#microbiology"],["Rina Khatun · Microbiology","faculty.html#microbiology"],["Serety Aktar · Microbiology","faculty.html#microbiology"]];
 const searchDialog = document.querySelector("#search-dialog");
 const input = document.querySelector("#search-input");
 const results = document.querySelector("#search-results");
